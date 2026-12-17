@@ -8,7 +8,7 @@
 
 <a href="https://lythos.nl"><img src="https://img.shields.io/badge/Portfolio-lythos.nl-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/thijs-nannings"><img src="https://img.shields.io/badge/LinkedIn-thijs--nannings-6366F1?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:Thijs.nannings@icloud.com"><img src="https://img.shields.io/badge/Email-contact-7C3AED?style=for-the-badge&logo=maildotru&logoColor=white"/></a>
+<a href="mailto:Thijs.nannings@icloud.com"><img src="https://img.shields.io/badge/Email-contact-7C3AED?style=for-the-badge&logo=icloud&logoColor=white"/></a>
 
 </div>
 
@@ -16,12 +16,12 @@
 
 ### 👋 About
 
-I'm a final-year **Medical Informatics** student at the University of Amsterdam and the founder of **[Lythos](https://lythos.nl)** a small software studio where I build AI-driven products for the Dutch healthcare and consumer market.
+I'm a final-year **Medical Informatics** student at the University of Amsterdam and the founder of **[Lythos](https://lythos.nl)**, a small software studio where I build AI-driven products for the Dutch healthcare and consumer market.
 
 Most of my work sits where **clinical domain knowledge meets software engineering**: EHR systems, HL7 FHIR data, LLM pipelines that turn messy medical language into something people can actually use, and the self-hosted infrastructure to run it all in production.
 
 - 🏥 **Healthcare tech:** EHR systems, synthetic FHIR data, clinical text simplification, grounded in real hospital workflows
-- 🤖 **Applied AI:** LLM pipelines, structured generation, validation-first design (Python · Gemini · LiteLLM)
+- 🤖 **Applied AI:** LLM pipelines, structured generation, MCP tooling and prompt-injection defence, validation-first design (Python · TypeScript · Gemini · LiteLLM)
 - ⚙️ **Full stack & infra:** FastAPI · PostgreSQL · React/Next.js · Docker, on self-hosted ARM64 cloud
 - 🤝 **Open to:** freelance work via Lythos, healthcare-tech collaborations, and interesting engineering roles
 
@@ -29,26 +29,33 @@ Most of my work sits where **clinical domain knowledge meets software engineerin
 
 ### 🚀 Featured Projects
 
+#### 🧪 [Lythos Labs](https://github.com/Lythos-studio/lythos-labs) · [labs.lythos.nl](https://labs.lythos.nl)
+**Small, working experiments that run in your browser**
+
+Eight self-contained open-source experiments, each with its own tests and license: **Airlock** (a prompt-injection defence for AI agents you can try to break), **Phantom** (WebGL2 images that only exist while they move), **Lock lab** (replays a Postgres migration's locks against live traffic), **Compose lab**, **Mail check**, **Brand lab**, an **MCP** server exposing every experiment as AI tools, and a React component kit.
+
+`TypeScript` · `WebGL2` · `MCP` · `AI security` · `MPL-2.0`
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### 🏥 [Zantrix](https://github.com/Thijsn04/Zantrix)
-**Open-source Electronic Health Record system**
+#### ✈️ [LifeTravel](https://www.lifetravel.app) · *Lythos*
+**Travel planner platform** *(client product)*
 
-An inspectable, modular EHR built to open up a space that's normally locked behind proprietary vendors. Informed by first-hand experience with hospital information systems.
+A production travel planner with itinerary management and automated PDF generation, running on self-hosted infrastructure.
 
-`Java` · `EHR` · `GDPR/AVG-aware` · `Open source`
+`TypeScript` · `FastAPI` · `PostgreSQL` · `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-#### ✈️ [LifeTravel](https://www.lifetravel.app) · *Lythos*
-**Travel Planner platform** *(client product)*
+#### 🧬 [SynthFHIR](https://github.com/Thijsn04/SynthFHIR)
+**Synthetic FHIR patient-data generator**
 
-A production travel planner system with itinerary management and automated PDF generation, running on self-hosted infrastructure.
+Generates relational, realistic clinical datasets across 48 FHIR resource types, conformant to R4/R5 and US Core. A REST API, CLI, Python library and web console, with no external APIs and no real patient data.
 
-`TypeScript` · `FastAPI` · `PostgreSQL` · `Docker`
+`Python` · `HL7 FHIR` · `FastAPI` · `Synthetic data`
 
 </td>
 </tr>
@@ -58,25 +65,23 @@ A production travel planner system with itinerary management and automated PDF g
 #### 💬 [MediClear-AI](https://github.com/Thijsn04/MediClear-AI)
 **Clinical text to plain language**
 
-Simplifies complex medical text, PDFs and images to B1 reading level with multi-language support and text-to-speech, powered by AI models.
+Turns dense medical documents into patient-friendly explanations at a chosen reading level (A2/B1/B2), in 17 languages, with any AI provider or a built-in demo mode that needs no key.
 
-`Python` · `Healthtech` · `Multimodal` · `Health literacy`
+`Python` · `FastAPI` · `LLMs` · `Health literacy`
 
 </td>
 <td width="50%" valign="top">
 
-#### 🧬 [SynthFHIR](https://github.com/Thijsn04/SynthFHIR)
-**Synthetic FHIR patient-data generator**
+#### ❤️ [AppleHealthDashboard](https://github.com/Thijsn04/AppleHealthDashboard)
+**Private, local Apple Health analytics**
 
-Generates fully relational, realistic clinical datasets across 27+ FHIR R4/R5 resource types with no APIs and no real patient data. Safe test data for healthcare devs.
+Import an Apple Health export and explore activity, heart, sleep, workouts and more in a local web app. No account, no trackers, no cloud upload.
 
-`Python` · `HL7 FHIR` · `FastAPI` · `Synthetic data`
+`Python` · `React` · `DuckDB` · `Privacy-first`
 
 </td>
 </tr>
 </table>
-
-<sub>More on GitHub: <a href="https://github.com/Thijsn04/Momentum">Momentum</a> (self-improvement PWA) · <a href="https://github.com/Thijsn04/AppleHealthDashboard">AppleHealthDashboard</a> (local health analytics) · <a href="https://github.com/Thijsn04/QuestLog">QuestLog</a> (AI goal tracking)</sub>
 
 ---
 
